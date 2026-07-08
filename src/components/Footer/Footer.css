@@ -1,0 +1,15 @@
+.footer{
+margin-top:60px;
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.footer h3{
+margin-bottom:10px;
+}
+
+.footer p{
+font-size:15px;
+}
